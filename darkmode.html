@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id='mode-toggle' onclick='toggleMode()'>Toggle Button</button>
+
+    <h1>I tried using light mode and dark mode</h1>
+    <form action=""></form>
+    
+
+    <style>
+        body{
+            background-color: #fff;
+            color: #000;
+            transition: background-color 0.3s, color o.3s;
+        }
+        body.dark-mode{
+            background-color: #333;
+            color: #fff;
+        }
+        button{
+            padding: 10px 20px;
+        }
+        button:hover{
+            background-color: #ccc;
+        }
+        button.dark-mode button{
+            background-color: #555;
+            color: #fff;
+        }
+        button.dark-mode button:hover{
+            background-color: #666;
+        }
+    </style>
+</body>
+<script src="/darkmode.js"></script>
+</html>
